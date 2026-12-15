@@ -1,0 +1,16 @@
+print("===== CITY ADDRESS =====")
+
+name = input("Enter Your Name: ")
+house = input("Enter House Number: ")
+street = input("Enter Street Name: ")
+city = input("Enter City Name: ")
+state = input("Enter State Name: ")
+pincode = input("Enter PIN Code: ")
+
+print("\n===== ADDRESS DETAILS =====")
+print("Name:", name)
+print("House Number:", house)
+print("Street:", street)
+print("City:", city)
+print("State:", state)
+print("PIN Code:", pincode)
